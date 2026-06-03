@@ -1,0 +1,629 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>刘心蕴个人经历底稿</title>
+  <style>
+    :root {
+      --bg: #f6f4ef;
+      --paper: #fffdf8;
+      --ink: #22201d;
+      --muted: #6f665c;
+      --line: #ddd5ca;
+      --accent: #8b3f2f;
+      --accent-soft: #f1ded8;
+      --tag-bg: #eee7dc;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC",
+        "Hiragino Sans GB", "Microsoft YaHei", Arial, sans-serif;
+      line-height: 1.72;
+      letter-spacing: 0;
+    }
+
+    .page {
+      width: min(1120px, calc(100% - 32px));
+      margin: 40px auto;
+      background: var(--paper);
+      border: 1px solid var(--line);
+      box-shadow: 0 18px 45px rgba(80, 61, 43, 0.10);
+    }
+
+    header {
+      padding: 48px 56px 34px;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .eyebrow {
+      margin: 0 0 10px;
+      color: var(--accent);
+      font-size: 13px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+    }
+
+    h1 {
+      margin: 0;
+      font-size: 38px;
+      line-height: 1.18;
+      letter-spacing: 0;
+    }
+
+    .subtitle {
+      margin: 14px 0 0;
+      max-width: 880px;
+      color: var(--muted);
+      font-size: 17px;
+    }
+
+    .meta-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 22px;
+    }
+
+    .tag {
+      display: inline-flex;
+      align-items: center;
+      min-height: 30px;
+      padding: 4px 10px;
+      border-radius: 6px;
+      background: var(--tag-bg);
+      color: #403a34;
+      font-size: 13px;
+      font-weight: 600;
+    }
+
+    main {
+      padding: 36px 56px 56px;
+    }
+
+    section {
+      margin-top: 38px;
+    }
+
+    section:first-child {
+      margin-top: 0;
+    }
+
+    h2 {
+      margin: 0 0 18px;
+      padding-bottom: 10px;
+      border-bottom: 1px solid var(--line);
+      font-size: 22px;
+      line-height: 1.3;
+      letter-spacing: 0;
+    }
+
+    h3 {
+      margin: 0;
+      font-size: 18px;
+      line-height: 1.45;
+      letter-spacing: 0;
+    }
+
+    p {
+      margin: 10px 0 0;
+    }
+
+    .lead {
+      margin: 0;
+      padding: 18px 20px;
+      border-left: 4px solid var(--accent);
+      background: var(--accent-soft);
+      font-size: 16px;
+    }
+
+    .timeline {
+      display: grid;
+      gap: 18px;
+    }
+
+    .item {
+      position: relative;
+      display: grid;
+      grid-template-columns: 180px 1fr;
+      gap: 24px;
+      padding: 20px 0 22px;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .item:last-child {
+      border-bottom: 0;
+    }
+
+    .date {
+      color: var(--accent);
+      font-size: 14px;
+      font-weight: 800;
+      line-height: 1.45;
+    }
+
+    .role {
+      margin-top: 4px;
+      color: var(--muted);
+      font-size: 14px;
+      font-weight: 600;
+    }
+
+    .summary {
+      margin-top: 8px;
+      font-weight: 700;
+    }
+
+    .details {
+      margin-top: 10px;
+      color: #37322d;
+    }
+
+    .value {
+      margin-top: 10px;
+      color: #4d453e;
+    }
+
+    .value strong {
+      color: var(--accent);
+    }
+
+    .grid-two {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 18px;
+    }
+
+    .panel {
+      padding: 18px 20px;
+      border: 1px solid var(--line);
+      background: #fffaf0;
+      border-radius: 6px;
+    }
+
+    .panel h3 {
+      margin-bottom: 8px;
+    }
+
+    ul {
+      margin: 10px 0 0;
+      padding-left: 20px;
+    }
+
+    li {
+      margin-top: 6px;
+    }
+
+    .note {
+      margin-top: 24px;
+      padding-top: 14px;
+      border-top: 1px solid var(--line);
+      color: var(--muted);
+      font-size: 13px;
+    }
+
+    @media (max-width: 760px) {
+      .page {
+        width: 100%;
+        margin: 0;
+        border-left: 0;
+        border-right: 0;
+      }
+
+      header,
+      main {
+        padding-left: 22px;
+        padding-right: 22px;
+      }
+
+      header {
+        padding-top: 32px;
+      }
+
+      h1 {
+        font-size: 30px;
+      }
+
+      .item {
+        grid-template-columns: 1fr;
+        gap: 8px;
+      }
+
+      .grid-two {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media print {
+      body {
+        background: #fff;
+      }
+
+      .page {
+        width: 100%;
+        margin: 0;
+        border: 0;
+        box-shadow: none;
+      }
+
+      header,
+      main {
+        padding-left: 32px;
+        padding-right: 32px;
+      }
+
+      .item,
+      .panel {
+        break-inside: avoid;
+      }
+    }
+  </style>
+</head>
+<body>
+  <article class="page">
+    <header>
+      <p class="eyebrow">Personal Profile Dossier</p>
+      <h1>刘心蕴 / Xinyun (Carina) Liu</h1>
+      <p class="subtitle">
+        Law + AI / LegalTech / Product & Workflow Execution 方向的早期职业人才，具备中美法学教育背景、
+        商事法律训练、法律科技内容与增长实践，以及早期 AI 产品运营和工作流设计经验。
+      </p>
+      <div class="meta-row">
+        <span class="tag">Law + AI</span>
+        <span class="tag">LegalTech</span>
+        <span class="tag">Commercial Law</span>
+        <span class="tag">Product Operations</span>
+        <span class="tag">Workflow Design</span>
+        <span class="tag">Bilingual CN / EN</span>
+      </div>
+    </header>
+
+    <main>
+      <section>
+        <h2>证书和技能</h2>
+        <div class="grid-two">
+          <div class="panel">
+            <h3>法律与资格证书</h3>
+            <ul>
+              <li>2023 年通过中国法律职业资格考试。</li>
+              <li>美国律师资格相关：MPRE 111 分、已通过 NYLE，并于 2026 年通过 New York Bar Exam。</li>
+              <li>中国计算机二级考试，良好。</li>
+            </ul>
+          </div>
+
+          <div class="panel">
+            <h3>语言能力</h3>
+            <ul>
+              <li>普通话：母语。</li>
+              <li>英语：流利，可进行英文法律写作、商务沟通和跨文化协作。</li>
+              <li>TOEFL 97；CET-4 636/710；CET-6 628/710。</li>
+            </ul>
+          </div>
+
+          <div class="panel">
+            <h3>法律技能</h3>
+            <ul>
+              <li>法律检索、合同审查、法律文书写作、案例分析。</li>
+              <li>证据整理、诉讼程序支持、案件事实归纳和争议焦点提炼。</li>
+              <li>公司法、商法、国际金融法、劳动法和合规分析。</li>
+              <li>北大法宝、中国裁判文书网、知网、威科先行，以及 Westlaw / LexisNexis 方向能力。</li>
+            </ul>
+          </div>
+
+          <div class="panel">
+            <h3>AI、产品与运营技能</h3>
+            <ul>
+              <li>Prompt Engineering 与 AI 协作流程设计。</li>
+              <li>LegalTech 内容策略、SEO 内容生产、产品对比文章和营销文案。</li>
+              <li>竞品分析、用户反馈整理、产品 demo 叙事、FAQ 和安全说明表达。</li>
+              <li>增长指标看板、KOL 分层、comment-led growth 和工作流优化。</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section>
+        <h2>个人总定位</h2>
+        <p class="lead">
+          刘心蕴是一名具有中美法学教育背景的 Law + AI / LegalTech / 产品与运营方向早期职业人才。
+          她的底层优势不是单一“法务”或“运营”，而是法律训练带来的严谨研究、证据意识、合同与风险识别能力，
+          叠加 AI 产品、内容增长、工作流设计和跨文化执行能力。
+        </p>
+        <p>
+          她适合被描述为：能够把复杂法律、商业和产品问题拆解成清晰流程，并推动落地的人。
+          她不是从法律“转走”，而是把法律训练迁移到 AI、产品运营和增长执行中。
+        </p>
+      </section>
+
+      <section>
+        <h2>教育背景</h2>
+        <div class="timeline">
+          <div class="item">
+            <div>
+              <div class="date">2020.09 - 2024.06</div>
+              <div class="role">华东政法大学</div>
+            </div>
+            <div>
+              <h3>法学学士 LL.B.｜涉外卓越国际金融法律人才实验班</h3>
+              <p class="summary">
+                本科阶段主线为国际金融法、公司法、商法与跨境法律训练，GPA 3.77/4.00，加权均分约 90.13/100。
+              </p>
+              <p class="details">
+                曾获大二学年单项奖学金、大三学年综合奖学金二等奖。核心课程包括债权法、商法总论、
+                民事诉讼法、公司法、法务及商务谈判技巧、国际经济法、金融市场学、国际金融法、
+                公司法案例研习、比较公司法等。
+              </p>
+              <p class="value">
+                <strong>体现价值：</strong>形成偏商业、公司、合同、金融和涉外语境的法律基础，
+                为后续 LegalTech、AI 合同审查和产品增长叙事提供底层专业支撑。
+              </p>
+            </div>
+          </div>
+
+          <div class="item">
+            <div>
+              <div class="date">2024.08 - 2025.05 / 2025.06</div>
+              <div class="role">Penn State Law</div>
+            </div>
+            <div>
+              <h3>LL.M.｜Commercial Law 方向</h3>
+              <p class="summary">
+                在美国法学院完成商法方向 LL.M. 学习，课程覆盖法律分析、写作与研究、合同法、公司法和职业伦理。
+              </p>
+              <p class="details">
+                通过美国法学院训练，提升英文法律写作、课堂讨论、职业沟通和 common law 语境下的合同与公司法理解。
+              </p>
+              <p class="value">
+                <strong>体现价值：</strong>能够在中美法律教育体系之间切换，并将英文法律研究和商业法律分析能力用于跨文化工作场景。
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section>
+        <h2>实习和工作经历</h2>
+        <div class="timeline">
+          <div class="item">
+            <div>
+              <div class="date">2021.07</div>
+              <div class="role">江苏省扬州市江都区人民检察院 第一检察部</div>
+            </div>
+            <div>
+              <h3>法律实习生</h3>
+              <p class="summary">
+                参与刑事案件审查起诉辅助工作，阅读卷宗、核对材料、参与讯问记录，并独立完成多份案件审查报告。
+              </p>
+              <p class="details">
+                实习期间了解公安机关移送审查起诉流程，检查材料缺漏、核对当事人信息，随检察官提讯犯罪嫌疑人并记录讯问内容。
+                阅读十多份卷宗，了解几十件案情，完成 4 份审查报告，涉及帮助信息网络犯罪活动罪、掩饰/隐瞒犯罪所得罪、
+                窝藏/包庇罪、强奸罪等类型，部分报告被检察官采用。
+              </p>
+              <p class="value">
+                <strong>体现价值：</strong>较早形成证据意识、细节审查能力和事实核对习惯，能够在大量材料中识别关键信息并进行法律判断。
+              </p>
+            </div>
+          </div>
+
+          <div class="item">
+            <div>
+              <div class="date">2022.08</div>
+              <div class="role">江苏省扬州市江都区人民法院 民一庭</div>
+            </div>
+            <div>
+              <h3>法律实习生</h3>
+              <p class="summary">
+                参与民商事案件审理辅助工作，完成卷宗整理、庭审旁听、文书校对、争议焦点归纳和判决书草拟训练。
+              </p>
+              <p class="details">
+                接触建筑工程、民间借贷、劳动争议、装饰装修等案件。通过阅读卷宗，学习围绕当事人、案由、诉讼请求、
+                双方陈述、证据材料和程序节点建立案件结构；庭审旁听中记录陈述与辩论内容，并结合疑问检索资料。
+                后期在法官助理指导下尝试草拟判决书，理解事实归纳、证据证明力、法律规范适用和裁判说理之间的关系。
+              </p>
+              <p class="value">
+                <strong>体现价值：</strong>具备“事实-证据-法律-结论”的结构化分析能力，并能主动复盘自己在事实归纳和证据识别上的不足。
+              </p>
+            </div>
+          </div>
+
+          <div class="item">
+            <div>
+              <div class="date">2023.05 - 2023.07</div>
+              <div class="role">Swatch Group 斯沃琪集团法务部</div>
+            </div>
+            <div>
+              <h3>法务实习生</h3>
+              <p class="summary">
+                在企业法务环境中参与合同校对与翻译、法律检索、知识产权保护和案件协助。
+              </p>
+              <p class="details">
+                处理租赁合同、装饰装修合同等合同文本，检查语言准确性、法律表达和潜在风险；使用威科先行等数据库检索法规和案例。
+                同时参与手表鉴定、商标侵权和盗窃案件协助，理解企业法务在品牌保护、合规支持和经营风险控制中的作用。
+              </p>
+              <p class="value">
+                <strong>体现价值：</strong>能够把法律判断放进企业运营和商业风险语境中，适合处理需要准确、细致和可交付的公司法务事务。
+              </p>
+            </div>
+          </div>
+
+          <div class="item">
+            <div>
+              <div class="date">2023.12 - 2024.03</div>
+              <div class="role">江苏钟山明镜（扬州）律师事务所</div>
+            </div>
+            <div>
+              <h3>法律实习生</h3>
+              <p class="summary">
+                深入参与民商事诉讼辅助、法律检索、文书起草、立案、庭审旁听、法律咨询和劳动法宣传活动。
+              </p>
+              <p class="details">
+                从学习律师职业规范开始，建立保密、诚信、留痕和风险意识。参与证据清单制作、民间借贷案件研究、
+                买卖合同催款律师函草拟、网上/线下立案、承揽合同庭审旁听、违约金赔偿检索、新公司法学习等任务。
+                曾撰写民间借贷纠纷起诉状样本和证据清单，指导咨询者收集证据；也参加劳动法权益宣传，面对面回应工资、
+                工时、解雇和仲裁问题。
+              </p>
+              <p class="value">
+                <strong>体现价值：</strong>实务成熟度明显提升，能把法律分析转化为文书、沟通、程序推进和客户可理解的建议；
+                同时具备细节敏感度、工作留痕意识和持续学习能力。
+              </p>
+            </div>
+          </div>
+
+          <div class="item">
+            <div>
+              <div class="date">2024.08 - 2025.06</div>
+              <div class="role">Penn State Dining Hall</div>
+            </div>
+            <div>
+              <h3>Dining Hall Assistant</h3>
+              <p class="summary">
+                在真实美国工作环境中承担餐饮服务、窗口协作、整理清洁和日常运营支持。
+              </p>
+              <p class="details">
+                在多个窗口服务学生，完成打饭、整理、清洁和与团队协作相关的基础运营任务；与经理、同事和学生持续沟通，
+                快速适应美国职场节奏和服务要求。
+              </p>
+              <p class="value">
+                <strong>体现价值：</strong>体现稳定、可靠、跨文化适应和服务意识，说明你能承担具体、重复、需要耐心和责任感的工作。
+              </p>
+            </div>
+          </div>
+
+          <div class="item">
+            <div>
+              <div class="date">2025.08 - 2026.03</div>
+              <div class="role">LastCheck</div>
+            </div>
+            <div>
+              <h3>LegalTech 内容、增长与 AI 工作流支持</h3>
+              <p class="summary">
+                进入 AI 与法律科技行业，围绕合同审查、文档比对、redlining 和 LegalOps 工作流进行内容、SEO、产品反馈和 AI 协作实践。
+              </p>
+              <p class="details">
+                创作 Twitter/X、LinkedIn 营销文案，用“一个词的改动可能改变合同风险”解释产品价值；撰写
+                How Lastcheck.ai Outperforms ChatGPT 等产品对比文章，说明通用 AI 在合同比对中可能遗漏格式、数字、
+                语义和上下文差异，而垂直产品能提供更准确的专业工作流。参与 SEO 选题、关键词与内容优化、AI prompt 工作流设计、
+                产品测试、bug 识别和用户体验反馈。
+              </p>
+              <p class="value">
+                <strong>体现价值：</strong>能够把法律实习中经历过的合同审查痛点转译成产品价值和市场表达，
+                兼具法律细节理解、AI 工具应用和用户痛点表达能力。
+              </p>
+            </div>
+          </div>
+
+          <div class="item">
+            <div>
+              <div class="date">2026.03 - 至今</div>
+              <div class="role">LastCheck（旗下产品：OpenComment）</div>
+            </div>
+            <div>
+              <h3>产品增长与运营 / AI Product & Growth Operations</h3>
+              <p class="summary">
+                参与早期 AI 产品 0 到 1 支持，围绕 LinkedIn comment-led growth、KOL 管理、官网承接、FAQ、安全说明和 demo 叙事建立增长闭环。
+              </p>
+              <p class="details">
+                将 2026 年 4 月定义为“最小增长闭环验证月”，验证 LinkedIn 评论曝光能否带来官网访问、注册/试用，
+                并管理用户对 spam automation 的误解。拆解增长代言人、运营、产品、合规、技术 Owner 的职责，
+                制定周节奏、每日节奏、指标看板和红灯条件。完成 Warmr、Taplio、Supergrow、AuthoredUp、Shield 等竞品公开平台、
+                用户评价和口碑风险分析。设计 demo 录制指南，将产品演示从菜单介绍改为按用户任务流讲价值。
+              </p>
+              <p class="value">
+                <strong>体现价值：</strong>能把模糊的早期产品问题拆成 ICP、KOL、内容、官网、FAQ、合规口径、埋点、指标和复盘机制；
+                具备产品化、结构化和跨职能执行能力。
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section>
+        <h2>竞赛、研究和领导力</h2>
+        <div class="timeline">
+          <div class="item">
+            <div>
+              <div class="date">2022.10 - 2022.11</div>
+              <div class="role">第四届“笃行杯”法律案例分析大赛</div>
+            </div>
+            <div>
+              <h3>三等奖｜案例分析成员</h3>
+              <p class="summary">
+                围绕收购股份纠纷案进行企业检索、法规案例检索、对赌协议效力分析和全案结构化整理。
+              </p>
+              <p class="details">
+                使用天眼查、企查查、北大法宝、中国裁判文书网、知网等工具，负责对赌协议有效性部分撰写，
+                并制作全案时间轴和人物关系图表。
+              </p>
+              <p class="value">
+                <strong>体现价值：</strong>擅长从复杂商业案件中建立结构，把公司、人物、交易、争议和法律问题转化为可沟通框架。
+              </p>
+            </div>
+          </div>
+
+          <div class="item">
+            <div>
+              <div class="date">2022.12 - 后续</div>
+              <div class="role">国际金融法律学院师生共同研究计划</div>
+            </div>
+            <div>
+              <h3>企业法律规制跨学科研究项目成员</h3>
+              <p class="summary">
+                研究法律与会计交叉视野中的公司法修订，关注股东出资义务、资本制度和资本公积相关问题。
+              </p>
+              <p class="details">
+                自学公司金融、公司投融资、财务报表分析等知识，并与导师和成员讨论资本公积是否适用诉讼时效等议题。
+              </p>
+              <p class="value">
+                <strong>体现价值：</strong>能够把公司法放进会计、金融和公司治理语境中理解，具备跨学科学习和商业法律洞察能力。
+              </p>
+            </div>
+          </div>
+
+          <div class="item">
+            <div>
+              <div class="date">2024.08 / 2025.01 - 至今</div>
+              <div class="role">Penn State Dance Club</div>
+            </div>
+            <div>
+              <h3>副主席 & Urban Dance Director / 社团负责人</h3>
+              <p class="summary">
+                参与管理 50+ 人团队，统筹团训、排练、演出、跨组织合作和赞助沟通。
+              </p>
+              <p class="details">
+                与主席团成员协作维持社团运行，协调校园资源，与学校管理部门和其他社团建立合作，并推动活动执行。
+              </p>
+              <p class="value">
+                <strong>体现价值：</strong>体现跨文化领导力、组织协调、资源沟通和团队执行能力，说明你不仅是参与者，也是组织者。
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section>
+        <h2>整体优势总结</h2>
+        <p>
+          你的经历可以总结成四条主线：第一，法律底盘扎实，覆盖检察院、法院、律所、企业法务四种场景；
+          第二，商法、公司法、合同和国际金融法方向明确，适合商业法律和 LegalTech；第三，进入美国后形成跨文化学习、
+          工作和领导力经验；第四，从 LastCheck 到 OpenComment，你已经把法律背景迁移到 AI 产品、内容增长和工作流执行中。
+        </p>
+        <p>
+          最值得强调的一句话是：你不是从法律“转走”，而是把法律训练迁移到了 AI 和产品运营里。
+          你的核心价值在于，能用法律人的严谨处理复杂信息，也能用产品和运营人的方式把复杂问题变成可执行的流程、内容和增长动作。
+        </p>
+        <p class="note">
+          本页面为个人经历底稿，适合继续扩写为 Notion 页面、求职 narrative、LinkedIn About、个人网站 profile 或正式简历素材库。
+        </p>
+      </section>
+    </main>
+  </article>
+</body>
+</html>
