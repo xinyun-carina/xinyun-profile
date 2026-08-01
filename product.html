@@ -1,0 +1,1194 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="刘心蕴 Carina Liu 的人工智能产品、产品营销、GTM 与销售运营项目网站。" />
+  <meta name="theme-color" content="#f4f7fb" />
+  <title>刘心蕴 Carina Liu｜人工智能产品与市场增长</title>
+  <style>
+    :root {
+      --bg: #eef3f8;
+      --paper: #ffffff;
+      --ink: #182235;
+      --ink-2: #3c4960;
+      --muted: #758197;
+      --line: #dfe6ef;
+      --soft: #f6f8fb;
+      --accent: #2857d9;
+      --accent-2: #eaf0ff;
+      --teal: #147565;
+      --gold: #b67518;
+      --rose: #b14962;
+      --shadow: 0 24px 70px rgba(38, 55, 91, .11);
+      --radius: 22px;
+      --max: 1180px;
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      color: var(--ink);
+      background:
+        radial-gradient(circle at 8% 2%, rgba(40, 87, 217, .11), transparent 28rem),
+        radial-gradient(circle at 95% 18%, rgba(20, 117, 101, .07), transparent 24rem),
+        var(--bg);
+      font-family: ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Arial, sans-serif;
+      line-height: 1.68;
+      -webkit-font-smoothing: antialiased;
+      text-rendering: optimizeLegibility;
+    }
+
+    a { color: inherit; }
+    button { font: inherit; }
+    strong { color: var(--ink); }
+
+    .shell {
+      width: min(calc(100% - 28px), var(--max));
+      margin: 26px auto 54px;
+    }
+
+    .site {
+      overflow: hidden;
+      border: 1px solid rgba(24, 34, 53, .08);
+      border-radius: 28px;
+      background: var(--paper);
+      box-shadow: var(--shadow);
+    }
+
+    .topbar {
+      min-height: 62px;
+      padding: 12px 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 18px;
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      border-bottom: 1px solid rgba(223, 230, 239, .9);
+      background: rgba(255,255,255,.92);
+      backdrop-filter: blur(14px);
+    }
+
+    .brand {
+      font-size: 13px;
+      font-weight: 850;
+      letter-spacing: .04em;
+    }
+
+    .nav {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      justify-content: flex-end;
+      gap: 6px;
+    }
+
+    .nav a,
+    .nav button {
+      border: 0;
+      border-radius: 999px;
+      padding: 8px 11px;
+      color: var(--muted);
+      background: transparent;
+      text-decoration: none;
+      cursor: pointer;
+      font-size: 12px;
+      font-weight: 780;
+    }
+
+    .nav a:hover,
+    .nav button:hover {
+      color: var(--ink);
+      background: var(--soft);
+    }
+
+    .hero {
+      padding: 58px 56px 46px;
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) 260px;
+      gap: 46px;
+      border-bottom: 1px solid var(--line);
+      background:
+        radial-gradient(circle at 86% 13%, rgba(40,87,217,.11), transparent 18rem),
+        linear-gradient(180deg, #fff 0%, #fbfcff 100%);
+    }
+
+    .eyebrow {
+      margin: 0 0 13px;
+      color: var(--accent);
+      font-size: 12px;
+      font-weight: 900;
+      letter-spacing: .12em;
+      text-transform: uppercase;
+    }
+
+    h1 {
+      margin: 0;
+      font-size: clamp(44px, 6.6vw, 78px);
+      line-height: .98;
+      letter-spacing: -.055em;
+      font-weight: 900;
+    }
+
+    .hero-title {
+      margin-top: 18px;
+      color: var(--accent);
+      font-size: clamp(18px, 2.5vw, 26px);
+      font-weight: 840;
+      letter-spacing: -.02em;
+    }
+
+    .hero-summary {
+      max-width: 760px;
+      margin: 20px 0 0;
+      color: var(--ink-2);
+      font-size: 16px;
+    }
+
+    .hero-actions {
+      margin-top: 26px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .btn {
+      min-height: 40px;
+      padding: 0 15px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      border: 1px solid var(--line);
+      border-radius: 999px;
+      color: var(--ink-2);
+      background: var(--paper);
+      text-decoration: none;
+      cursor: pointer;
+      font-size: 13px;
+      font-weight: 820;
+      transition: transform .2s ease, border-color .2s ease, box-shadow .2s ease;
+    }
+
+    .btn:hover {
+      transform: translateY(-1px);
+      border-color: #bdc9d9;
+      box-shadow: 0 8px 20px rgba(26, 43, 78, .08);
+    }
+
+    .btn.primary {
+      border-color: var(--accent);
+      color: #fff;
+      background: var(--accent);
+    }
+
+    .profile-card {
+      align-self: start;
+      padding: 20px;
+      border: 1px solid var(--line);
+      border-radius: 22px;
+      background: rgba(255,255,255,.78);
+      box-shadow: 0 12px 32px rgba(44, 60, 95, .07);
+    }
+
+    .avatar {
+      width: 90px;
+      height: 90px;
+      display: grid;
+      place-items: center;
+      border-radius: 25px;
+      color: var(--accent);
+      background: linear-gradient(145deg, rgba(40,87,217,.18), rgba(40,87,217,.04));
+      border: 1px solid rgba(40,87,217,.18);
+      font-size: 28px;
+      font-weight: 900;
+      letter-spacing: -.05em;
+    }
+
+    .profile-card h2 {
+      margin: 17px 0 4px;
+      font-size: 18px;
+      letter-spacing: -.02em;
+    }
+
+    .profile-card p {
+      margin: 0;
+      color: var(--muted);
+      font-size: 13px;
+    }
+
+    .profile-list {
+      margin-top: 16px;
+      display: grid;
+      gap: 10px;
+    }
+
+    .profile-item {
+      padding-top: 10px;
+      border-top: 1px solid var(--line);
+    }
+
+    .profile-item span {
+      display: block;
+      color: var(--muted);
+      font-size: 11px;
+      font-weight: 780;
+    }
+
+    .profile-item strong {
+      display: block;
+      margin-top: 2px;
+      font-size: 13px;
+      font-weight: 800;
+    }
+
+    .method-strip {
+      padding: 22px 36px;
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 12px;
+      border-bottom: 1px solid var(--line);
+      background: var(--soft);
+    }
+
+    .method-item {
+      padding: 13px 14px;
+      border: 1px solid var(--line);
+      border-radius: 15px;
+      background: var(--paper);
+    }
+
+    .method-item b {
+      display: block;
+      color: var(--accent);
+      font-size: 12px;
+      font-weight: 900;
+    }
+
+    .method-item span {
+      display: block;
+      margin-top: 3px;
+      color: var(--ink-2);
+      font-size: 13px;
+    }
+
+    .section {
+      padding: 46px 50px;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .section:last-child { border-bottom: 0; }
+
+    .section-head {
+      display: flex;
+      align-items: end;
+      justify-content: space-between;
+      gap: 24px;
+      margin-bottom: 24px;
+    }
+
+    .section-kicker {
+      margin: 0;
+      color: var(--accent);
+      font-size: 11px;
+      font-weight: 900;
+      letter-spacing: .12em;
+      text-transform: uppercase;
+    }
+
+    .section h2 {
+      margin: 4px 0 0;
+      font-size: clamp(26px, 3.6vw, 40px);
+      line-height: 1.1;
+      letter-spacing: -.04em;
+    }
+
+    .section-description {
+      max-width: 730px;
+      margin: 10px 0 0;
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    .filter-wrap {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      justify-content: flex-end;
+    }
+
+    .filter {
+      border: 1px solid var(--line);
+      border-radius: 999px;
+      padding: 8px 12px;
+      color: var(--muted);
+      background: var(--paper);
+      cursor: pointer;
+      font-size: 12px;
+      font-weight: 820;
+    }
+
+    .filter.active {
+      border-color: var(--accent);
+      color: #fff;
+      background: var(--accent);
+    }
+
+    .timeline {
+      display: grid;
+      gap: 22px;
+    }
+
+    .company-block {
+      padding: 25px;
+      border: 1px solid var(--line);
+      border-radius: 22px;
+      background: #fff;
+      box-shadow: 0 12px 36px rgba(39, 55, 90, .055);
+    }
+
+    .company-head {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) auto;
+      gap: 18px;
+      align-items: start;
+      padding-bottom: 19px;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .company-name {
+      margin: 0;
+      font-size: 23px;
+      font-weight: 900;
+      letter-spacing: -.035em;
+    }
+
+    .company-role {
+      margin-top: 4px;
+      color: var(--accent);
+      font-size: 14px;
+      font-weight: 820;
+    }
+
+    .company-summary {
+      max-width: 760px;
+      margin: 10px 0 0;
+      color: var(--ink-2);
+      font-size: 14px;
+    }
+
+    .company-date {
+      padding: 7px 11px;
+      border-radius: 999px;
+      color: var(--muted);
+      background: var(--soft);
+      font-size: 12px;
+      font-weight: 800;
+      white-space: nowrap;
+    }
+
+    .project-grid {
+      margin-top: 20px;
+      display: grid;
+      gap: 16px;
+    }
+
+    .project {
+      overflow: hidden;
+      border: 1px solid var(--line);
+      border-radius: 18px;
+      background: #fcfdff;
+      transition: opacity .2s ease, transform .2s ease;
+    }
+
+    .project.hidden { display: none; }
+
+    .project-top {
+      padding: 18px 19px 16px;
+      display: grid;
+      grid-template-columns: minmax(0,1fr) auto;
+      gap: 14px;
+      align-items: start;
+      background: linear-gradient(180deg, #fff 0%, #fbfcff 100%);
+    }
+
+    .project h3 {
+      margin: 0;
+      font-size: 18px;
+      line-height: 1.25;
+      letter-spacing: -.025em;
+    }
+
+    .project-desc {
+      margin: 7px 0 0;
+      color: var(--muted);
+      font-size: 13px;
+    }
+
+    .role-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      justify-content: flex-end;
+    }
+
+    .role-tag,
+    .output-tag {
+      display: inline-flex;
+      align-items: center;
+      min-height: 25px;
+      padding: 3px 8px;
+      border-radius: 999px;
+      font-size: 10px;
+      font-weight: 860;
+      white-space: nowrap;
+    }
+
+    .role-tag { color: var(--accent); background: var(--accent-2); }
+    .role-tag[data-role="销售运营"] { color: var(--teal); background: #e5f4f0; }
+    .role-tag[data-role="产品运营"] { color: var(--gold); background: #fbf1df; }
+    .role-tag[data-role="内容与品牌"] { color: var(--rose); background: #fae9ee; }
+    .role-tag[data-role="技术支持"] { color: #6650a8; background: #eeeafd; }
+
+    .role-sections {
+      padding: 0 19px 18px;
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0,1fr));
+      gap: 12px;
+    }
+
+    .role-section {
+      padding: 14px 15px;
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      background: #fff;
+    }
+
+    .role-section.dimmed { display: none; }
+
+    .role-title {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 12px;
+      font-weight: 900;
+    }
+
+    .role-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: var(--accent);
+    }
+
+    .role-section ul {
+      margin: 9px 0 0;
+      padding-left: 17px;
+      color: var(--ink-2);
+      font-size: 13px;
+    }
+
+    .role-section li + li { margin-top: 5px; }
+
+    .outputs {
+      padding: 13px 19px 16px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 7px;
+      border-top: 1px solid var(--line);
+      background: var(--soft);
+    }
+
+    .output-tag {
+      color: var(--ink-2);
+      background: #fff;
+      border: 1px solid var(--line);
+    }
+
+    .skills-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 14px;
+    }
+
+    .skill-card {
+      padding: 19px;
+      border: 1px solid var(--line);
+      border-radius: 18px;
+      background: var(--soft);
+    }
+
+    .skill-card h3 {
+      margin: 0;
+      font-size: 15px;
+    }
+
+    .skill-card p {
+      margin: 7px 0 0;
+      color: var(--muted);
+      font-size: 13px;
+    }
+
+    .education-grid {
+      display: grid;
+      grid-template-columns: 1.15fr .85fr;
+      gap: 16px;
+    }
+
+    .edu-card {
+      padding: 21px;
+      border: 1px solid var(--line);
+      border-radius: 18px;
+      background: #fff;
+    }
+
+    .edu-card h3 { margin: 0; font-size: 17px; }
+    .edu-meta { margin-top: 4px; color: var(--accent); font-size: 13px; font-weight: 800; }
+    .edu-card p { margin: 8px 0 0; color: var(--ink-2); font-size: 13px; }
+
+    .resume-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 14px;
+    }
+
+    .resume-card {
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      min-height: 180px;
+      border: 1px solid var(--line);
+      border-radius: 18px;
+      background: linear-gradient(180deg, #fff 0%, #f8faff 100%);
+    }
+
+    .resume-card h3 { margin: 0; font-size: 17px; }
+    .resume-card p { margin: 8px 0 18px; color: var(--muted); font-size: 13px; }
+    .resume-card .btn { margin-top: auto; align-self: flex-start; }
+
+    .footer {
+      padding: 28px 50px 34px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 18px;
+      color: var(--muted);
+      background: var(--soft);
+      font-size: 12px;
+    }
+
+    .footer a { color: var(--accent); font-weight: 800; text-decoration: none; }
+
+    @media (max-width: 920px) {
+      .hero { grid-template-columns: 1fr; }
+      .profile-card { max-width: 460px; }
+      .method-strip { grid-template-columns: repeat(2, 1fr); }
+      .role-sections { grid-template-columns: 1fr; }
+      .skills-grid, .resume-grid { grid-template-columns: 1fr; }
+      .education-grid { grid-template-columns: 1fr; }
+      .section-head { align-items: start; flex-direction: column; }
+      .filter-wrap { justify-content: flex-start; }
+    }
+
+    @media (max-width: 640px) {
+      .shell { width: min(calc(100% - 12px), var(--max)); margin-top: 6px; }
+      .site { border-radius: 18px; }
+      .topbar { padding: 9px 12px; }
+      .nav a { display: none; }
+      .hero { padding: 38px 22px 30px; gap: 26px; }
+      .method-strip { padding: 16px 18px; grid-template-columns: 1fr; }
+      .section { padding: 36px 20px; }
+      .company-block { padding: 18px; }
+      .company-head, .project-top { grid-template-columns: 1fr; }
+      .role-tags { justify-content: flex-start; }
+      .footer { padding: 24px 20px; align-items: flex-start; flex-direction: column; }
+    }
+
+    @media print {
+      body { background: #fff; }
+      .shell { width: 100%; margin: 0; }
+      .site { border: 0; border-radius: 0; box-shadow: none; }
+      .topbar, .filter-wrap, .hero-actions, .resume-section { display: none !important; }
+      .hero, .section { padding-left: 28px; padding-right: 28px; }
+      .project, .company-block, .skill-card, .edu-card { break-inside: avoid; box-shadow: none; }
+      .project.hidden, .role-section.dimmed { display: block !important; }
+    }
+  </style>
+</head>
+<body>
+  <div class="shell">
+    <main class="site">
+      <header class="topbar">
+        <div class="brand">CARINA LIU · 项目型个人网站</div>
+        <nav class="nav" aria-label="主导航">
+          <a href="#projects">项目经历</a>
+          <a href="#capabilities">能力结构</a>
+          <a href="#background">背景</a>
+          <a href="#resumes">简历</a>
+          <button type="button" onclick="window.print()">打印 / 导出 PDF</button>
+        </nav>
+      </header>
+
+      <section class="hero">
+        <div>
+          <p class="eyebrow">人工智能产品 · 产品营销 · 市场进入 · 销售运营</p>
+          <h1>刘心蕴<br><span style="font-size:.56em; letter-spacing:-.025em; color:#53617b;">Carina Liu</span></h1>
+          <div class="hero-title">把复杂用户工作流，转化为清晰的产品、市场与销售体系</div>
+          <p class="hero-summary">
+            我拥有中美法律训练，先后参与 Legal AI 与销售科技产品的增长、产品测试和市场进入工作。
+            我擅长研究复杂业务问题，复原真实用户工作流，把模糊需求转化为产品定位、理想客户画像、
+            触达流程、销售运营规则和可执行的标准操作流程。
+          </p>
+          <div class="hero-actions">
+            <a class="btn primary" href="#projects">查看项目经历</a>
+            <a class="btn" href="https://www.linkedin.com/in/carina-liu-opencomment" target="_blank" rel="noopener">LinkedIn</a>
+            <a class="btn" href="#resumes">下载岗位简历</a>
+          </div>
+        </div>
+
+        <aside class="profile-card" aria-label="个人概览">
+          <div class="avatar">CL</div>
+          <h2>人工智能产品与市场增长</h2>
+          <p>企业软件 / 销售科技 / Legal AI</p>
+          <div class="profile-list">
+            <div class="profile-item">
+              <span>当前角色</span>
+              <strong>OpenComment AI 联合创始人兼增长负责人</strong>
+            </div>
+            <div class="profile-item">
+              <span>核心方向</span>
+              <strong>产品营销、GTM、销售运营、产品运营</strong>
+            </div>
+            <div class="profile-item">
+              <span>工作语言</span>
+              <strong>中文、英文</strong>
+            </div>
+            <div class="profile-item">
+              <span>专业资格</span>
+              <strong>已通过中国法律职业资格考试、美国纽约州律师考试</strong>
+            </div>
+          </div>
+        </aside>
+      </section>
+
+      <section class="method-strip" aria-label="工作方法">
+        <div class="method-item"><b>01 研究复杂问题</b><span>快速理解行业、产品、用户与平台规则。</span></div>
+        <div class="method-item"><b>02 复原真实流程</b><span>从实际动作出发，识别断点、边界和依赖。</span></div>
+        <div class="method-item"><b>03 连接产品与市场</b><span>把技术能力翻译成用户价值与使用场景。</span></div>
+        <div class="method-item"><b>04 推动标准化落地</b><span>沉淀流程图、需求、提示词、模板和标准操作流程。</span></div>
+      </section>
+
+      <section class="section" id="projects">
+        <div class="section-head">
+          <div>
+            <p class="section-kicker">Project Portfolio</p>
+            <h2>项目经历</h2>
+            <p class="section-description">
+              每个项目按照不同岗位视角拆分。选择岗位标签，可查看同一项目中与该岗位最相关的工作内容。
+            </p>
+          </div>
+          <div class="filter-wrap" role="group" aria-label="岗位筛选">
+            <button class="filter active" data-filter="全部">全部</button>
+            <button class="filter" data-filter="产品营销">产品营销</button>
+            <button class="filter" data-filter="GTM">GTM</button>
+            <button class="filter" data-filter="销售运营">销售运营</button>
+            <button class="filter" data-filter="产品运营">产品运营</button>
+            <button class="filter" data-filter="内容与品牌">内容与品牌</button>
+            <button class="filter" data-filter="技术支持">产品测试 / 技术支持</button>
+          </div>
+        </div>
+
+        <div class="timeline">
+          <article class="company-block">
+            <div class="company-head">
+              <div>
+                <h3 class="company-name">OpenComment AI</h3>
+                <div class="company-role">联合创始人兼增长负责人</div>
+                <p class="company-summary">
+                  参与一款面向企业销售与增长团队的人工智能辅助 LinkedIn 互动产品，从产品探索、工作流设计、
+                  理想客户画像和客户开发，到产品叙事、邀请转化、产品测试与平台风险研究。
+                </p>
+              </div>
+              <div class="company-date">2026—至今</div>
+            </div>
+
+            <div class="project-grid">
+              <section class="project" data-roles="产品营销,GTM,销售运营,产品运营">
+                <div class="project-top">
+                  <div>
+                    <h3>产品定位与早期市场进入体系</h3>
+                    <p class="project-desc">解决早期产品功能多、目标用户与使用边界不清晰的问题。</p>
+                  </div>
+                  <div class="role-tags">
+                    <span class="role-tag" data-role="产品营销">产品营销</span>
+                    <span class="role-tag" data-role="GTM">GTM</span>
+                    <span class="role-tag" data-role="销售运营">销售运营</span>
+                    <span class="role-tag" data-role="产品运营">产品运营</span>
+                  </div>
+                </div>
+                <div class="role-sections">
+                  <div class="role-section" data-role-section="产品营销">
+                    <div class="role-title"><span class="role-dot"></span>产品营销</div>
+                    <ul>
+                      <li>梳理产品与客户关系管理、冷邮件、私信自动化和销售互动工具的边界，提炼以公开评论建立信任的核心价值。</li>
+                      <li>将评论生成、联系人监控、Apollo 导入和浏览器插件等功能转化为创始人、销售和增长团队可理解的业务场景。</li>
+                      <li>撰写网站功能表达、演示逻辑、常见问题、部门版介绍和用户故事。</li>
+                    </ul>
+                  </div>
+                  <div class="role-section" data-role-section="GTM">
+                    <div class="role-title"><span class="role-dot"></span>GTM</div>
+                    <ul>
+                      <li>定义 Target Reach Out、Conference Reach Out 与 Monitor 三类核心进入场景。</li>
+                      <li>连接目标客户筛选、帖子发现、公开互动、后续邀请和持续跟进，形成早期市场验证路径。</li>
+                      <li>把产品、内容、客户开发和演示动作纳入统一执行节奏。</li>
+                    </ul>
+                  </div>
+                  <div class="role-section" data-role-section="销售运营">
+                    <div class="role-title"><span class="role-dot"></span>销售运营</div>
+                    <ul>
+                      <li>设计 Conference List、Target List、Monitor List，以及 Campaign、Group、Contact 的管理层级。</li>
+                      <li>根据评论是否发送、作者是否互动及触达次数，定义下一步跟进动作。</li>
+                      <li>明确产品不承担完整客户关系管理、交易阶段和私信序列，控制流程边界。</li>
+                    </ul>
+                  </div>
+                  <div class="role-section" data-role-section="产品运营">
+                    <div class="role-title"><span class="role-dot"></span>产品运营</div>
+                    <ul>
+                      <li>复原用户从找人、导入、互动到后续承接的完整工作流，识别产品断点。</li>
+                      <li>将模糊需求整理为 Current State、流程图、功能需求和验收逻辑。</li>
+                      <li>参与确定以 Reach Out 与 Monitor 为核心的最小可行产品范围。</li>
+                    </ul>
+                  </div>
+                </div>
+                <div class="outputs">
+                  <span class="output-tag">产品定位框架</span>
+                  <span class="output-tag">核心工作流</span>
+                  <span class="output-tag">功能边界说明</span>
+                  <span class="output-tag">演示与常见问题</span>
+                  <span class="output-tag">需求与验收材料</span>
+                </div>
+              </section>
+
+              <section class="project" data-roles="GTM,销售运营,产品运营">
+                <div class="project-top">
+                  <div>
+                    <h3>理想客户画像与 Apollo 客户开发系统</h3>
+                    <p class="project-desc">从大量企业中识别真正适合产品的目标公司和买方角色。</p>
+                  </div>
+                  <div class="role-tags">
+                    <span class="role-tag" data-role="GTM">GTM</span>
+                    <span class="role-tag" data-role="销售运营">销售运营</span>
+                    <span class="role-tag" data-role="产品运营">产品运营</span>
+                  </div>
+                </div>
+                <div class="role-sections">
+                  <div class="role-section" data-role-section="GTM">
+                    <div class="role-title"><span class="role-dot"></span>GTM</div>
+                    <ul>
+                      <li>按区域、企业规模、行业、产品类别、交付模式和目标职位建立理想客户画像。</li>
+                      <li>围绕品牌曝光、主动获客和及时互动三类需求设计 P1、P2、不匹配和待确认的判断标准。</li>
+                      <li>将市场假设转化为可验证的公司筛选、角色筛选和客户开发规则。</li>
+                    </ul>
+                  </div>
+                  <div class="role-section" data-role-section="销售运营">
+                    <div class="role-title"><span class="role-dot"></span>销售运营</div>
+                    <ul>
+                      <li>使用 Apollo 的 Industry、Keywords、Title、Location 和 Company Size 等条件建立名单。</li>
+                      <li>设计线索优先级、联系人分组和后续动作，支持批量触达与持续跟进。</li>
+                      <li>研究 Apollo、HubSpot、Lemlist 与 OpenComment 的数据和动作衔接。</li>
+                    </ul>
+                  </div>
+                  <div class="role-section" data-role-section="产品运营">
+                    <div class="role-title"><span class="role-dot"></span>产品运营</div>
+                    <ul>
+                      <li>复现 Apollo 无法按 List 精确导入、按职位分批搜索及跨 List 混入等实际问题。</li>
+                      <li>将操作障碍整理为问题背景、用户影响、理想流程和产品改进建议。</li>
+                      <li>形成可复用的人工智能研究提示词和公司分类标准。</li>
+                    </ul>
+                  </div>
+                </div>
+                <div class="outputs">
+                  <span class="output-tag">理想客户画像表</span>
+                  <span class="output-tag">P1/P2 分类规则</span>
+                  <span class="output-tag">Apollo 筛选逻辑</span>
+                  <span class="output-tag">人工智能研究提示词</span>
+                  <span class="output-tag">连接功能问题报告</span>
+                </div>
+              </section>
+
+              <section class="project" data-roles="GTM,产品营销,销售运营">
+                <div class="project-top">
+                  <div>
+                    <h3>邀请转化、Credits 激活与归因设计</h3>
+                    <p class="project-desc">建立从公开互动到点击、注册和演示的阶段性验证框架。</p>
+                  </div>
+                  <div class="role-tags">
+                    <span class="role-tag" data-role="产品营销">产品营销</span>
+                    <span class="role-tag" data-role="GTM">GTM</span>
+                    <span class="role-tag" data-role="销售运营">销售运营</span>
+                  </div>
+                </div>
+                <div class="role-sections">
+                  <div class="role-section" data-role-section="产品营销">
+                    <div class="role-title"><span class="role-dot"></span>产品营销</div>
+                    <ul>
+                      <li>设计以 1,000 Credits 为激励的试用邀请表达，并统一演示、产品页面和英文体验预期。</li>
+                      <li>根据作者、公司、帖子与互动信号撰写个性化邀请，避免机械销售话术。</li>
+                      <li>将 Credits 提示放在链接跳转后的产品流程中，而不是增加额外兑换码。</li>
+                    </ul>
+                  </div>
+                  <div class="role-section" data-role-section="GTM">
+                    <div class="role-title"><span class="role-dot"></span>GTM</div>
+                    <ul>
+                      <li>将早期验证目标聚焦在 Invite → Click → Sign-up，而非过早延伸到完整生命周期。</li>
+                      <li>区分平台、子来源、活动、内容和个人等归因粒度，支持逐步细化验证。</li>
+                      <li>连接公开互动、演示邀请和试用激活，形成可执行转化路径。</li>
+                    </ul>
+                  </div>
+                  <div class="role-section" data-role-section="销售运营">
+                    <div class="role-title"><span class="role-dot"></span>销售运营</div>
+                    <ul>
+                      <li>设计 UTM Source、Medium、Campaign、Content 与个人级链接结构。</li>
+                      <li>明确不同邀请渠道和活动来源需要记录的数据字段。</li>
+                      <li>建立阶段漏斗，便于后续比较点击率、注册率和演示转化。</li>
+                    </ul>
+                  </div>
+                </div>
+                <div class="outputs">
+                  <span class="output-tag">邀请文案体系</span>
+                  <span class="output-tag">Credits 激活路径</span>
+                  <span class="output-tag">UTM 结构</span>
+                  <span class="output-tag">阶段转化漏斗</span>
+                </div>
+              </section>
+
+              <section class="project" data-roles="产品营销,内容与品牌,销售运营">
+                <div class="project-top">
+                  <div>
+                    <h3>LinkedIn 评论触达与品牌表达体系</h3>
+                    <p class="project-desc">把公开互动从单条评论，升级为可持续的品牌与客户连接流程。</p>
+                  </div>
+                  <div class="role-tags">
+                    <span class="role-tag" data-role="产品营销">产品营销</span>
+                    <span class="role-tag" data-role="内容与品牌">内容与品牌</span>
+                    <span class="role-tag" data-role="销售运营">销售运营</span>
+                  </div>
+                </div>
+                <div class="role-sections">
+                  <div class="role-section" data-role-section="产品营销">
+                    <div class="role-title"><span class="role-dot"></span>产品营销</div>
+                    <ul>
+                      <li>将“评论是信任与熟悉度来源”转化为面向企业销售与增长团队的产品价值。</li>
+                      <li>针对创始人、销售、市场和增长等角色设计不同产品介绍与使用场景。</li>
+                      <li>围绕 Human-in-the-loop、人工审核和可控自动化建立信任叙事。</li>
+                    </ul>
+                  </div>
+                  <div class="role-section" data-role-section="内容与品牌">
+                    <div class="role-title"><span class="role-dot"></span>内容与品牌</div>
+                    <ul>
+                      <li>设计 Comment Profile，包括身份、语气、语言、长度、表情和是否推销等规则。</li>
+                      <li>形成 Default 与 Lively 两类评论风格，统一公司账号使用 we/our 的品牌口吻。</li>
+                      <li>基于作者、公司、原帖主题和互动信号，持续撰写英文评论与邀请。</li>
+                    </ul>
+                  </div>
+                  <div class="role-section" data-role-section="销售运营">
+                    <div class="role-title"><span class="role-dot"></span>销售运营</div>
+                    <ul>
+                      <li>将评论、作者互动、私信、邀请和 Monitor 设计为连续动作。</li>
+                      <li>根据 Sent 状态、互动结果和触达次数定义 Follow-up 规则。</li>
+                      <li>整理可复用的模板、判断条件和日常执行标准。</li>
+                    </ul>
+                  </div>
+                </div>
+                <div class="outputs">
+                  <span class="output-tag">Comment Profile</span>
+                  <span class="output-tag">品牌语气规范</span>
+                  <span class="output-tag">个性化评论模板</span>
+                  <span class="output-tag">邀请模板</span>
+                  <span class="output-tag">Follow-up 规则</span>
+                </div>
+              </section>
+
+              <section class="project" data-roles="产品运营,产品营销,技术支持">
+                <div class="project-top">
+                  <div>
+                    <h3>产品测试、平台风险与人工审核机制</h3>
+                    <p class="project-desc">在增长效率与 LinkedIn 平台安全之间建立可解释、可控制的产品边界。</p>
+                  </div>
+                  <div class="role-tags">
+                    <span class="role-tag" data-role="产品运营">产品运营</span>
+                    <span class="role-tag" data-role="产品营销">产品营销</span>
+                    <span class="role-tag" data-role="技术支持">产品测试 / 技术支持</span>
+                  </div>
+                </div>
+                <div class="role-sections">
+                  <div class="role-section" data-role-section="产品运营">
+                    <div class="role-title"><span class="role-dot"></span>产品运营</div>
+                    <ul>
+                      <li>测试 Apollo Connection、联系人筛选、Reach Out Results、Recent Posts 和 Chrome Extension 等功能。</li>
+                      <li>将 Bug、变更请求、讨论和新功能统一纳入产品发现、定义、验收与复盘流程。</li>
+                      <li>建立 OpenComment 功能发现与迭代标准操作流程，并沉淀为 Codex Skill。</li>
+                    </ul>
+                  </div>
+                  <div class="role-section" data-role-section="产品营销">
+                    <div class="role-title"><span class="role-dot"></span>产品营销</div>
+                    <ul>
+                      <li>将人工审核、建议确认和可选自动发布解释为产品可信度与控制力。</li>
+                      <li>研究 LinkedIn 自动化风险、平台容忍边界和不同增长工具的风险差异。</li>
+                      <li>把合规和风险语言转化为用户能够理解的产品信息。</li>
+                    </ul>
+                  </div>
+                  <div class="role-section" data-role-section="技术支持">
+                    <div class="role-title"><span class="role-dot"></span>产品测试 / 技术支持</div>
+                    <ul>
+                      <li>记录复现步骤、实际结果、预期结果、影响范围和相关场景。</li>
+                      <li>输出 Bug Report、常见问题、操作说明和验收标准。</li>
+                      <li>协助产品与工程团队理解真实用户操作和业务影响。</li>
+                    </ul>
+                  </div>
+                </div>
+                <div class="outputs">
+                  <span class="output-tag">产品测试记录</span>
+                  <span class="output-tag">Bug Report</span>
+                  <span class="output-tag">平台风险研究</span>
+                  <span class="output-tag">人工审核机制</span>
+                  <span class="output-tag">产品迭代 SOP</span>
+                </div>
+              </section>
+            </div>
+          </article>
+
+          <article class="company-block">
+            <div class="company-head">
+              <div>
+                <h3 class="company-name">LastCheck.ai</h3>
+                <div class="company-role">增长专员｜Legal AI</div>
+                <p class="company-summary">
+                  负责面向中小企业用户的法律人工智能内容、产品教育、竞品研究与产品测试，
+                  将合同工作流、法律风险和人工智能能力转化为可理解的内容和可执行的产品反馈。
+                </p>
+              </div>
+              <div class="company-date">2025—2026</div>
+            </div>
+
+            <div class="project-grid">
+              <section class="project" data-roles="产品营销,内容与品牌">
+                <div class="project-top">
+                  <div>
+                    <h3>Legal AI 内容、搜索优化与用户教育</h3>
+                    <p class="project-desc">帮助非法律背景的企业用户理解合同风险、产品能力和实际使用方式。</p>
+                  </div>
+                  <div class="role-tags">
+                    <span class="role-tag" data-role="产品营销">产品营销</span>
+                    <span class="role-tag" data-role="内容与品牌">内容与品牌</span>
+                  </div>
+                </div>
+                <div class="role-sections">
+                  <div class="role-section" data-role-section="产品营销">
+                    <div class="role-title"><span class="role-dot"></span>产品营销</div>
+                    <ul>
+                      <li>围绕合同导入、风险识别、影响分析、修改建议和人工智能代理等场景设计产品教育内容。</li>
+                      <li>将复杂法律概念和产品功能转化为中小企业创始人、运营和业务负责人可理解的语言。</li>
+                      <li>研究合同审查和 Legal AI 竞品的目标用户、功能结构与市场表达。</li>
+                    </ul>
+                  </div>
+                  <div class="role-section" data-role-section="内容与品牌">
+                    <div class="role-title"><span class="role-dot"></span>内容与品牌</div>
+                    <ul>
+                      <li>按照每周 1 篇博客、1–2 篇 LinkedIn、5 条 X 的节奏开展英文内容运营。</li>
+                      <li>围绕用户问题、搜索意图、竞品比较和产品教育规划选题与内容结构。</li>
+                      <li>使用人工智能辅助研究、提纲、英文写作、审核和内容复用，并保留人工核查。</li>
+                    </ul>
+                  </div>
+                </div>
+                <div class="outputs">
+                  <span class="output-tag">英文博客</span>
+                  <span class="output-tag">LinkedIn 与 X 内容</span>
+                  <span class="output-tag">用户教育材料</span>
+                  <span class="output-tag">竞品研究</span>
+                  <span class="output-tag">人工智能内容流程</span>
+                </div>
+              </section>
+
+              <section class="project" data-roles="产品运营,技术支持,产品营销">
+                <div class="project-top">
+                  <div>
+                    <h3>合同审查产品工作流测试与反馈</h3>
+                    <p class="project-desc">从真实合同任务出发，验证文件导入、审查结果与修改建议的完整体验。</p>
+                  </div>
+                  <div class="role-tags">
+                    <span class="role-tag" data-role="产品运营">产品运营</span>
+                    <span class="role-tag" data-role="技术支持">产品测试 / 技术支持</span>
+                    <span class="role-tag" data-role="产品营销">产品营销</span>
+                  </div>
+                </div>
+                <div class="role-sections">
+                  <div class="role-section" data-role-section="产品运营">
+                    <div class="role-title"><span class="role-dot"></span>产品运营</div>
+                    <ul>
+                      <li>围绕 Gmail、DocuSign、Word/PDF 导入与转换、合同审查、Impact、Suggestion 和 Agent 开展场景测试。</li>
+                      <li>从用户任务出发检查不同功能之间的流程衔接、结果一致性和使用障碍。</li>
+                      <li>将产品问题连接到用户教育、内容主题和后续产品改进。</li>
+                    </ul>
+                  </div>
+                  <div class="role-section" data-role-section="技术支持">
+                    <div class="role-title"><span class="role-dot"></span>产品测试 / 技术支持</div>
+                    <ul>
+                      <li>记录复现步骤、实际结果、预期结果及相关文件和场景。</li>
+                      <li>与产品、工程和增长团队沟通问题，支持问题定位和修改确认。</li>
+                      <li>整理常见问题和操作说明，降低用户理解成本。</li>
+                    </ul>
+                  </div>
+                  <div class="role-section" data-role-section="产品营销">
+                    <div class="role-title"><span class="role-dot"></span>产品营销</div>
+                    <ul>
+                      <li>基于真实产品流程识别用户最难理解的功能，并调整产品表达和教育内容。</li>
+                      <li>将合同风险、产品结果和操作步骤转化为具体使用场景。</li>
+                      <li>通过测试反馈连接产品体验与市场信息，而不是只做功能宣传。</li>
+                    </ul>
+                  </div>
+                </div>
+                <div class="outputs">
+                  <span class="output-tag">场景测试</span>
+                  <span class="output-tag">问题复现记录</span>
+                  <span class="output-tag">产品反馈</span>
+                  <span class="output-tag">常见问题</span>
+                  <span class="output-tag">用户工作流</span>
+                </div>
+              </section>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section" id="capabilities">
+        <div class="section-head">
+          <div>
+            <p class="section-kicker">Capabilities</p>
+            <h2>能力结构</h2>
+            <p class="section-description">围绕企业人工智能产品的产品、市场与销售协作形成的复合能力。</p>
+          </div>
+        </div>
+        <div class="skills-grid">
+          <div class="skill-card">
+            <h3>产品与用户工作流</h3>
+            <p>用户任务复原、产品发现、最小可行产品边界、需求拆解、流程图、测试、验收和迭代标准操作流程。</p>
+          </div>
+          <div class="skill-card">
+            <h3>产品营销与市场进入</h3>
+            <p>产品定位、价值主张、理想客户画像、买方角色、竞品分析、使用场景、演示、常见问题和早期市场验证。</p>
+          </div>
+          <div class="skill-card">
+            <h3>销售运营与客户开发</h3>
+            <p>Apollo 筛选、客户分层、联系人管理、Campaign、触达规则、Follow-up、邀请、阶段漏斗和 UTM 归因。</p>
+          </div>
+          <div class="skill-card">
+            <h3>内容与品牌表达</h3>
+            <p>企业软件英文内容、LinkedIn 与 X、搜索内容、品牌语气、个性化评论、邀请文案和复杂概念翻译。</p>
+          </div>
+          <div class="skill-card">
+            <h3>产品测试与支持</h3>
+            <p>场景测试、问题复现、实际与预期结果、影响范围、常见问题、Bug Report、产品反馈和跨团队沟通。</p>
+          </div>
+          <div class="skill-card">
+            <h3>法律与风险方法</h3>
+            <p>中美法律训练带来的证据意识、风险识别、边界判断、精确表达，以及对平台规则、隐私和合规问题的研究能力。</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="background">
+        <div class="section-head">
+          <div>
+            <p class="section-kicker">Background</p>
+            <h2>教育与专业背景</h2>
+          </div>
+        </div>
+        <div class="education-grid">
+          <div class="edu-card">
+            <h3>Penn State Dickinson Law</h3>
+            <div class="edu-meta">法学硕士｜Business Law｜2024—2025</div>
+            <p>在美国完成商法方向法学硕士训练，强化复杂材料阅读、英文研究、法律写作与跨文化沟通能力。</p>
+          </div>
+          <div class="edu-card">
+            <h3>华东政法大学</h3>
+            <div class="edu-meta">法学学士｜国际金融法</div>
+            <p>接受公司法、金融法和国际商事法律训练，并具备检察院、法院、律师事务所及企业法务实习经历。</p>
+          </div>
+          <div class="edu-card">
+            <h3>专业资格</h3>
+            <div class="edu-meta">中国与美国纽约州</div>
+            <p>已通过中国法律职业资格考试、美国纽约州律师考试。</p>
+          </div>
+          <div class="edu-card">
+            <h3>职业方法</h3>
+            <div class="edu-meta">从法律训练迁移至人工智能产品</div>
+            <p>将证据意识、风险识别、结构化分析和精确表达应用于产品定位、工作流设计、市场进入和销售运营。</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section resume-section" id="resumes">
+        <div class="section-head">
+          <div>
+            <p class="section-kicker">Role-specific Resumes</p>
+            <h2>岗位简历</h2>
+            <p class="section-description">根据同一组项目经历，分别突出产品营销、市场进入和销售运营的岗位关键词与业务链路。</p>
+          </div>
+        </div>
+        <div class="resume-grid">
+          <article class="resume-card">
+            <h3>海外产品营销经理</h3>
+            <p>突出产品定位、理想客户画像、竞品分析、产品叙事、演示与销售赋能。</p>
+            <a class="btn" href="resumes/刘心蕴_海外产品营销经理_简历.docx" download>下载 Word 简历</a>
+          </article>
+          <article class="resume-card">
+            <h3>GTM 经理</h3>
+            <p>突出目标市场、客户分层、客户开发策略、激活路径、归因和跨职能协作。</p>
+            <a class="btn" href="resumes/刘心蕴_GTM经理_简历.docx" download>下载 Word 简历</a>
+          </article>
+          <article class="resume-card">
+            <h3>海外销售运营经理</h3>
+            <p>突出销售流程、联系人管理、工具衔接、客户优先级、销售赋能和漏斗追踪。</p>
+            <a class="btn" href="resumes/刘心蕴_海外销售运营经理_简历.docx" download>下载 Word 简历</a>
+          </article>
+        </div>
+      </section>
+
+      <footer class="footer">
+        <span>© 2026 刘心蕴 Carina Liu · 人工智能产品与市场增长</span>
+        <span><a href="https://www.linkedin.com/in/carina-liu-opencomment" target="_blank" rel="noopener">LinkedIn</a> · 网站内容可继续补充量化数据与项目材料链接</span>
+      </footer>
+    </main>
+  </div>
+
+  <script>
+    const filterButtons = Array.from(document.querySelectorAll('.filter'));
+    const projects = Array.from(document.querySelectorAll('.project'));
+    const roleSections = Array.from(document.querySelectorAll('.role-section'));
+
+    function applyFilter(role) {
+      projects.forEach(project => {
+        const roles = (project.dataset.roles || '').split(',');
+        project.classList.toggle('hidden', role !== '全部' && !roles.includes(role));
+      });
+
+      roleSections.forEach(section => {
+        const sectionRole = section.dataset.roleSection;
+        section.classList.toggle('dimmed', role !== '全部' && sectionRole !== role);
+      });
+    }
+
+    filterButtons.forEach(button => {
+      button.addEventListener('click', () => {
+        filterButtons.forEach(item => item.classList.remove('active'));
+        button.classList.add('active');
+        applyFilter(button.dataset.filter);
+      });
+    });
+  </script>
+</body>
+</html>
