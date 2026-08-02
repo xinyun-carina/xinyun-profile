@@ -1,0 +1,722 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>刘心蕴个人经历底稿</title>
+  <style>
+    :root {
+      --bg: #f6f4ef;
+      --paper: #fffdf8;
+      --ink: #22201d;
+      --muted: #6f665c;
+      --line: #ddd5ca;
+      --accent: #8b3f2f;
+      --accent-soft: #f1ded8;
+      --tag-bg: #eee7dc;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC",
+        "Hiragino Sans GB", "Microsoft YaHei", Arial, sans-serif;
+      line-height: 1.72;
+      letter-spacing: 0;
+    }
+
+    .page {
+      width: min(1120px, calc(100% - 32px));
+      margin: 40px auto;
+      background: var(--paper);
+      border: 1px solid var(--line);
+      box-shadow: 0 18px 45px rgba(80, 61, 43, 0.10);
+    }
+
+    header {
+      padding: 48px 56px 34px;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .eyebrow {
+      margin: 0 0 10px;
+      color: var(--accent);
+      font-size: 13px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+    }
+
+    h1 {
+      margin: 0;
+      font-size: 38px;
+      line-height: 1.18;
+      letter-spacing: 0;
+    }
+
+    .subtitle {
+      margin: 14px 0 0;
+      max-width: 880px;
+      color: var(--muted);
+      font-size: 17px;
+    }
+
+    .meta-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 22px;
+    }
+
+    .tag {
+      display: inline-flex;
+      align-items: center;
+      min-height: 30px;
+      padding: 4px 10px;
+      border-radius: 6px;
+      background: var(--tag-bg);
+      color: #403a34;
+      font-size: 13px;
+      font-weight: 600;
+    }
+
+    main {
+      padding: 36px 56px 56px;
+    }
+
+    section {
+      margin-top: 38px;
+    }
+
+    section:first-child {
+      margin-top: 0;
+    }
+
+    h2 {
+      margin: 0 0 18px;
+      padding-bottom: 10px;
+      border-bottom: 1px solid var(--line);
+      font-size: 22px;
+      line-height: 1.3;
+      letter-spacing: 0;
+    }
+
+    h3 {
+      margin: 0;
+      font-size: 18px;
+      line-height: 1.45;
+      letter-spacing: 0;
+    }
+
+    p {
+      margin: 10px 0 0;
+    }
+
+    .lead {
+      margin: 0;
+      padding: 18px 20px;
+      border-left: 4px solid var(--accent);
+      background: var(--accent-soft);
+      font-size: 16px;
+    }
+
+    .timeline {
+      display: grid;
+      gap: 18px;
+    }
+
+    .item {
+      position: relative;
+      display: grid;
+      grid-template-columns: 180px 1fr;
+      gap: 24px;
+      padding: 20px 0 22px;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .item:last-child {
+      border-bottom: 0;
+    }
+
+    .date {
+      color: var(--accent);
+      font-size: 14px;
+      font-weight: 800;
+      line-height: 1.45;
+    }
+
+    .role {
+      margin-top: 4px;
+      color: var(--muted);
+      font-size: 14px;
+      font-weight: 600;
+    }
+
+    .summary {
+      margin-top: 8px;
+      font-weight: 700;
+    }
+
+    .details {
+      margin-top: 10px;
+      color: #37322d;
+    }
+
+    .value {
+      margin-top: 10px;
+      color: #4d453e;
+    }
+
+    .value strong {
+      color: var(--accent);
+    }
+
+    .role-fit {
+      margin-top: 12px;
+      padding: 12px 14px;
+      border-left: 3px solid var(--accent);
+      background: #fbf3ec;
+      color: #4d453e;
+      border-radius: 0 6px 6px 0;
+    }
+
+    .role-fit strong {
+      color: var(--accent);
+    }
+
+    .grid-two {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 18px;
+    }
+
+    .panel {
+      padding: 18px 20px;
+      border: 1px solid var(--line);
+      background: #fffaf0;
+      border-radius: 6px;
+    }
+
+    .panel h3 {
+      margin-bottom: 8px;
+    }
+
+    ul {
+      margin: 10px 0 0;
+      padding-left: 20px;
+    }
+
+    li {
+      margin-top: 6px;
+    }
+
+    .achievement-list {
+      margin-top: 12px;
+    }
+
+    .achievement-list strong {
+      color: var(--ink);
+      font-weight: 800;
+    }
+
+    .note {
+      margin-top: 24px;
+      padding-top: 14px;
+      border-top: 1px solid var(--line);
+      color: var(--muted);
+      font-size: 13px;
+    }
+
+    @media (max-width: 760px) {
+      .page {
+        width: 100%;
+        margin: 0;
+        border-left: 0;
+        border-right: 0;
+      }
+
+      header,
+      main {
+        padding-left: 22px;
+        padding-right: 22px;
+      }
+
+      header {
+        padding-top: 32px;
+      }
+
+      h1 {
+        font-size: 30px;
+      }
+
+      .item {
+        grid-template-columns: 1fr;
+        gap: 8px;
+      }
+
+      .grid-two {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media print {
+      body {
+        background: #fff;
+      }
+
+      .page {
+        width: 100%;
+        margin: 0;
+        border: 0;
+        box-shadow: none;
+      }
+
+      header,
+      main {
+        padding-left: 32px;
+        padding-right: 32px;
+      }
+
+      .item,
+      .panel {
+        break-inside: avoid;
+      }
+    }
+  </style>
+</head>
+<body>
+  <article class="page">
+    <header>
+      <p class="eyebrow">个人经历底稿</p>
+      <h1>刘心蕴</h1>
+      <p class="subtitle">
+        面向涉外商事与跨境监管类律所岗位的中文简历底稿：具备中美法学教育背景、商事法律训练、法律科技内容与增长实践，
+        以及早期人工智能产品运营和工作流设计经验。
+      </p>
+      <div class="meta-row">
+        <span class="tag">法律与人工智能</span>
+        <span class="tag">法律科技</span>
+        <span class="tag">商事法律</span>
+        <span class="tag">产品运营</span>
+        <span class="tag">工作流设计</span>
+        <span class="tag">中英双语</span>
+        <span class="tag">国际制裁与出口管制</span>
+        <span class="tag">跨境交易</span>
+        <span class="tag">中美监管业务</span>
+        <span class="tag">高科技合规</span>
+      </div>
+    </header>
+
+    <main>
+      <section>
+        <h2>证书和技能</h2>
+        <div class="grid-two">
+          <div class="panel">
+            <h3>法律与资格证书</h3>
+            <ul>
+              <li>2023 年通过中国法律职业资格考试。</li>
+              <li>美国律师资格相关：MPRE 111 分、已通过 NYLE，并于 2026 年通过纽约州律师考试。</li>
+              <li>中国计算机二级考试，良好。</li>
+            </ul>
+          </div>
+
+          <div class="panel">
+            <h3>语言能力</h3>
+            <ul>
+              <li>普通话：母语。</li>
+              <li>英语：流利，可进行英文法律写作、商务沟通和跨文化协作。</li>
+              <li>托福 102；大学英语四级 636/710；大学英语六级 628/710。</li>
+            </ul>
+          </div>
+
+          <div class="panel">
+            <h3>法律技能</h3>
+            <ul>
+              <li>法律检索、合同审查、法律文书写作、案例分析。</li>
+              <li>证据整理、诉讼程序支持、案件事实归纳和争议焦点提炼。</li>
+              <li>公司法、商法、国际金融法、劳动法和合规分析。</li>
+              <li>北大法宝、中国裁判文书网、知网、威科先行，以及美国法律数据库方向能力。</li>
+            </ul>
+          </div>
+
+          <div class="panel">
+            <h3>人工智能、产品与运营技能</h3>
+            <ul>
+              <li>熟练使用 AI 工具，包括 GPT、Codex，可结合自定义法律 skills 提升检索、写作、归档和材料整理效率。</li>
+              <li>具备从零学习能力，曾从法律背景切入产品运营、增长分析和工作流设计，并完成可交付成果。</li>
+              <li>法律科技内容策略、搜索优化内容生产、产品对比文章和营销文案。</li>
+              <li>竞品分析、用户反馈整理、产品演示叙事、常见问题和安全说明表达。</li>
+              <li>增长指标看板、意见领袖分层、评论驱动增长、工作流优化及自用工具搭建。</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section>
+        <h2>目标岗位需求理解</h2>
+        <p class="lead">
+          目标岗位可概括为涉外商事与跨境监管类律所岗位，可能涉及跨境交易、国际制裁、出口管制、国际仲裁、
+          高科技企业合规、客户简报、尽职调查、风险评估和项目协调。
+        </p>
+        <p class="role-fit">
+          <strong>理由：</strong>这类岗位通常需要英文能力、美国法学习背景、商事法律基础、监管研究能力和直接支持客户材料的能力；
+          <strong>简历对应：</strong>中美法学教育、企业法务、律所、法院、法律科技和美国工作经历。
+        </p>
+      </section>
+
+      <section>
+        <h2>个人总定位</h2>
+        <p class="lead">
+          刘心蕴是一名具有中美法学教育背景的法律、AI、法律科技和产品运营方向早期职业人才。
+          她的底层优势不是单一“法务”或“运营”，而是法律训练带来的严谨研究、证据意识、合同与风险识别能力，
+          叠加 AI 产品、内容增长、工作流设计和跨文化执行能力。
+        </p>
+        <p>
+          她适合被描述为：能够把复杂法律、商业和产品问题拆解成清晰流程，并推动落地的人。
+          她不是从法律“转走”，而是把法律训练迁移到 AI、产品运营和增长执行中。
+        </p>
+      </section>
+
+      <section>
+        <h2>教育背景</h2>
+        <div class="timeline">
+          <div class="item">
+            <div>
+              <div class="date">2020.09 - 2024.06</div>
+              <div class="role">华东政法大学</div>
+            </div>
+            <div>
+              <h3>法学学士｜涉外卓越国际金融法律人才实验班</h3>
+              <p class="summary">
+                本科阶段主线为国际金融法、公司法、商法与跨境法律训练；平均绩点 3.76/4.00，平均分 89.82/100，学分合计 155。
+              </p>
+              <ul class="achievement-list">
+                <li>高分课程包括国际经济法（97）、刑事诉讼法学（97）、法律文书（95）、国际金融法（94）、公司法学（93）、国际私法（93）、金融市场学（92）、法务及商务谈判技巧（92）、民事诉讼法学（90）、债权法学（90）、公司法案例研习（90）。｜理由：突出与涉外交易、国际仲裁和客户材料写作直接相关的课程；简历对应：中文成绩单中的真实分数。</li>
+                <li>曾获大二学年单项奖学金、大三学年综合奖学金二等奖。｜理由：补充稳定学习表现和综合能力；简历对应：截图中的荣誉奖项。</li>
+              </ul>
+              <p class="role-fit">
+                <strong>对应同类岗位：</strong>国际金融法、公司法、商法和商务谈判训练，能支持跨境交易、投资结构、
+                监管风险和客户简报的基础研究，适合从商业法律问题切入中美监管业务。
+              </p>
+            </div>
+          </div>
+
+          <div class="item">
+            <div>
+              <div class="date">2024.08 - 2025.05 / 2025.06</div>
+              <div class="role">宾州州立大学法学院</div>
+            </div>
+            <div>
+              <h3>法学硕士｜商法方向</h3>
+              <p class="summary">
+                在美国法学院完成商法方向法学硕士学习；累计绩点 3.57/4.00，已获法学硕士学位。
+              </p>
+              <ul class="achievement-list">
+                <li>课程成绩包括法律分析、写作与研究（A）、合同法（A）、现代公司法务（A）、宪法（一）（A-）、财产法（A-）、公司法（B+）、职业责任（B+）、证据法（B-）。｜理由：按用户要求使用真实等级，突出英文法律写作、合同、公司法和美国法基础；简历对应：宾州州立大学成绩单。</li>
+                <li>通过美国法学院训练，提升英文法律写作、课堂讨论、职业沟通和美国法语境下的合同与公司法理解。｜理由：岗位由美国律师带队，偏好英语好、有留学背景；简历对应：美国法硕学习经历。</li>
+              </ul>
+              <p class="role-fit">
+                <strong>对应同类岗位：</strong>美国法学院的法律分析、写作与研究、合同法和公司法训练，
+                能对应英文法律研究、美国监管框架研究、跨境交易支持和国际争议材料准备。
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section>
+        <h2>实习和工作经历</h2>
+        <div class="timeline">
+          <div class="item">
+            <div>
+              <div class="date">2026.03 - 至今</div>
+              <div class="role">LastCheck（旗下产品：OpenComment）</div>
+            </div>
+            <div>
+              <h3>产品增长与运营</h3>
+              <p class="summary">
+                参与早期 AI 产品从零到一支持，围绕平台合规、评论增长、意见领袖管理、官网承接、常见问题、安全说明和演示叙事建立增长闭环。
+              </p>
+              <ul class="achievement-list">
+                <li><strong>平台合规研究：</strong>研究领英、Reddit 等平台的规则、用户氛围和自动化风险，协助判断产品应选择何种增长渠道，并平衡商业效率、用户接受度和平台合规边界。｜理由：同类律所岗位常服务高科技客户，需要理解前沿产品的商业目标、平台规则和风险边界；简历对应：OpenComment 平台选择、风险分析和增长策略工作。</li>
+                <li><strong>跨职能协调：</strong>拆解增长代言人、运营、产品、合规和技术负责人的职责，制定周节奏、每日节奏、指标看板和风险条件。｜理由：涉外商事与跨境监管项目需要多方协作、任务拆解和进度推进；简历对应：OpenComment 跨职能协作经历。</li>
+                <li><strong>竞品与风险分析：</strong>完成 5 个竞品公开平台、用户评价和口碑风险分析，支持产品定位和合规表达。｜理由：对应监管背景研究、客户简报和风险评估；简历对应：OpenComment 竞品分析经历。</li>
+                <li><strong>客户化表达：</strong>设计产品演示录制指南，围绕常见问题、安全说明和官网承接整理产品能力、合规边界和商业价值。｜理由：同类岗位需要把复杂内容整理成客户可读材料；简历对应：OpenComment 产品演示、安全说明和常见问题工作。</li>
+                <li><strong>（次要）运营执行：</strong>持续整理领英互动、官网承接、评论话术和每日复盘材料，协助把曝光、访问、注册和试用串成可追踪流程。｜理由：体现运营执行、数据意识和结果跟踪能力；简历对应：OpenComment 每日评论、官网承接和增长闭环工作。</li>
+                <li><strong>（次要）内部沟通：</strong>围绕产品能力、安全说明、用户误解和演示材料，与运营、产品、合规和技术负责人对齐信息，推动想法转化为可交付文案。｜理由：涉外项目同样需要在律师、客户和内部团队之间准确传递信息；简历对应：OpenComment 跨职能沟通和安全说明工作。</li>
+                <li><strong>（次要）英文阅读与快速学习：</strong>阅读 5 个竞品官网、用户评价、产品说明和平台评论，快速理解评论增长工具的商业模式、客户痛点和差异化定位。｜理由：体现英文阅读、快速学习和商业逻辑理解；简历对应：OpenComment 竞品分析、口碑风险分析和产品定位工作。</li>
+              </ul>
+              <p class="value">
+                <strong>体现价值：</strong>能把模糊的早期产品问题拆成平台选择、目标客户、意见领袖、内容、官网、常见问题、合规口径、埋点、指标和复盘机制；
+                具备产品化、结构化、跨职能执行和商业逻辑理解能力。
+              </p>
+              <p class="role-fit">
+                <strong>对应同类岗位：</strong>OpenComment 体现我对 AI 产品、高科技商业语境、合规表达和跨职能推进的理解；
+                这能帮助我在跨境监管和高科技合规项目中整理可执行、可沟通的客户支持材料。
+              </p>
+            </div>
+          </div>
+
+          <div class="item">
+            <div>
+              <div class="date">2025.08 - 2026.03</div>
+              <div class="role">LastCheck</div>
+            </div>
+            <div>
+              <h3>法律科技内容、增长与 AI 工作流支持</h3>
+              <p class="summary">
+                围绕合同审查、文档比对、修订痕迹和法律运营场景，支持内容、产品反馈和 AI 协作流程。
+              </p>
+              <ul class="achievement-list">
+                <li><strong>合同风险表达：</strong>围绕合同审查、文档比对和修订痕迹创作法律科技内容，用“一个词的改动可能改变合同风险”解释产品价值。｜理由：同类岗位接触高科技客户，需要理解技术产品和法律工作流；简历对应：LastCheck 法律科技内容经历。</li>
+                <li><strong>产品对比写作：</strong>撰写产品对比文章，说明通用 AI 在合同比对中可能遗漏格式、数字、语义和上下文差异。｜理由：体现复杂技术问题的法律化表达能力；简历对应：产品对比文章写作经历。</li>
+                <li><strong>合同样本测试：</strong>接触并整理数据许可协议、永久数据许可协议、主服务协议、保密协议、员工手册、租赁协议、采购协议、建设协议、开发协议和授权文件等多类测试合同。｜理由：体现对科技公司常见合同构成和业务场景的理解；简历对应：LastCheck 测试合同文件夹中的真实合同样本。</li>
+                <li><strong>风险点识别：</strong>围绕数据使用、保密义务、授权范围、服务交付、付款安排、终止条款、责任限制和争议解决等条款观察产品比对效果。｜理由：涉外商事岗位需要从合同文本中识别商业风险和合规风险；简历对应：LastCheck 合同审查、文档比对和产品测试经历。</li>
+                <li><strong>关键词选题：</strong>参与搜索优化选题、关键词筛选和内容优化，将合同审查痛点转化为目标用户可理解的产品叙事。｜理由：客户简报和风险说明同样需要把复杂信息讲清楚；简历对应：搜索优化内容和关键词工作。</li>
+                <li><strong>产品反馈：</strong>参与 AI 工作流设计、产品测试、问题识别和用户体验反馈，关注不同合同格式、修订版本和处理耗时对结果稳定性的影响。｜理由：对应高科技合规项目中的产品和技术背景理解；简历对应：产品测试、问题反馈和工作流迭代经历。</li>
+              </ul>
+              <p class="value">
+                <strong>体现价值：</strong>能够把法律实习中经历过的合同审查痛点转译成产品价值和市场表达，
+                兼具法律细节理解、AI 工具应用、科技公司合同理解和用户痛点表达能力。
+              </p>
+              <p class="role-fit">
+                <strong>对应同类岗位：</strong>LastCheck 让我理解合同审查、修订痕迹、法律运营和 AI 工作流，
+                可对应高科技、AI 和跨境交易场景下的法律研究、客户材料和产品技术背景理解。
+              </p>
+            </div>
+          </div>
+
+          <div class="item">
+            <div>
+              <div class="date">2024.08 - 2025.06</div>
+              <div class="role">宾州州立大学餐厅</div>
+            </div>
+            <div>
+              <h3>餐厅助理</h3>
+              <p class="summary">
+                在美国校园工作环境中承担日常服务和团队协作，积累英文环境下的稳定执行经验。
+              </p>
+              <ul class="achievement-list">
+                <li><strong>跨文化协作：</strong>在美国校园工作环境中与经理、同事和学生持续沟通，适应英文服务场景和快节奏轮班安排。｜理由：同类岗位重视英语能力和留学背景；简历对应：美国校园工作经历。</li>
+                <li><strong>稳定执行：</strong>在多个服务窗口完成餐饮服务、整理清洁和基础运营任务，训练重复性工作中的准确、耐心和责任感。｜理由：律所实习需要稳定、细致和低错误率；简历对应：餐厅多窗口服务经历。</li>
+                <li><strong>现场响应：</strong>根据窗口需求和团队分工及时调整任务，提升在规则明确、节奏紧凑环境中的协作能力。｜理由：同类岗位需要项目协调和快速响应；简历对应：美国工作环境下的团队协作。</li>
+              </ul>
+              <p class="value">
+                <strong>体现价值：</strong>体现稳定、可靠、跨文化适应和服务意识，说明你能承担具体、重复、需要耐心和责任感的工作。
+              </p>
+              <p class="role-fit">
+                <strong>对应同类岗位：</strong>涉外团队常处在中外律师和跨办公室协作环境中，这段美国工作经历能证明我适应英文工作语境、
+                快节奏协作和持续稳定执行的能力。
+              </p>
+            </div>
+          </div>
+
+          <div class="item">
+            <div>
+              <div class="date">2023.12 - 2024.03</div>
+              <div class="role">江苏钟山明镜（扬州）律师事务所</div>
+            </div>
+            <div>
+              <h3>法律实习生</h3>
+              <p class="summary">
+                深入参与民商事诉讼辅助、法律检索、文书起草、立案、庭审旁听、法律咨询和劳动法宣传活动。
+              </p>
+              <ul class="achievement-list">
+                <li><strong>诉讼支持：</strong>参与民间借贷、买卖合同、承揽合同等民商事案件，完成证据清单、事实整理、法规检索和庭审记录。｜理由：国际争议解决同样需要事实、证据和规则检索；简历对应：钟山明镜律所民商事诉讼辅助。</li>
+                <li><strong>文书起草：</strong>协助草拟起诉状、律师函和证据清单，将客户事实转化为诉讼请求、证据目录和法律表达。｜理由：对应法律备忘录、客户简报和文书支持；简历对应：律所文书起草经历。</li>
+                <li><strong>程序推进：</strong>参与网上和线下立案、文书校对和材料递交，建立保密、诚信、留痕和期限意识。｜理由：跨境项目需要流程推进和材料管理；简历对应：律所立案和材料递交经历。</li>
+                <li><strong>法律咨询：</strong>参与劳动法权益宣传，面对面回应工资、工时、解雇和仲裁问题。｜理由：体现把法律规则转化为客户可理解建议的能力；简历对应：劳动法宣传和法律咨询经历。</li>
+              </ul>
+              <p class="value">
+                <strong>体现价值：</strong>实务成熟度明显提升，能把法律分析转化为文书、沟通、程序推进和客户可理解的建议；
+                同时具备细节敏感度、工作留痕意识和持续学习能力。
+              </p>
+              <p class="role-fit">
+                <strong>对应同类岗位：</strong>律所实习训练了我对文书质量、客户沟通和程序推进的基本敏感度；
+                这些能力可迁移到国际争议解决、法律备忘录、客户简报和跨境项目协调中。
+              </p>
+            </div>
+          </div>
+
+          <div class="item">
+            <div>
+              <div class="date">2023.05 - 2023.07</div>
+              <div class="role">斯沃琪集团法务部</div>
+            </div>
+            <div>
+              <h3>法务实习生</h3>
+              <p class="summary">
+                在跨国企业法务环境中参与合同文本、法律检索、知识产权保护和经营风险支持。
+              </p>
+              <ul class="achievement-list">
+                <li><strong>合同校对：</strong>处理租赁合同、装饰装修合同等文本，检查语言准确性、法律表达、定义一致性和潜在风险点。｜理由：跨境交易和客户报告需要合同审阅与风险识别；简历对应：斯沃琪集团合同校对与翻译经历。</li>
+                <li><strong>法律检索：</strong>使用威科先行检索法规和案例，为合同、品牌保护和经营风险问题提供法律支持。｜理由：同类岗位需要监管规则和背景研究；简历对应：企业法务法律检索经历。</li>
+                <li><strong>知识产权保护：</strong>参与手表鉴定、商标侵权和盗窃案件协助，理解证据收集、品牌保护和经营风险控制。｜理由：高科技客户同样重视知识产权、合规和商业风险；简历对应：斯沃琪集团知识产权和案件协助经历。</li>
+                <li><strong>商业风险识别：</strong>在跨国企业语境中观察法务如何支持门店经营、合同履行和品牌保护。｜理由：同类岗位可能直接对接企业客户，需要把法律判断放进商业语境；简历对应：跨国企业法务实习。</li>
+              </ul>
+              <p class="value">
+                <strong>体现价值：</strong>能够把法律判断放进企业运营和商业风险语境中，适合处理需要准确、细致和可交付的公司法务事务。
+              </p>
+              <p class="role-fit">
+                <strong>对应同类岗位：</strong>跨国企业法务经历与跨境交易、合规风险评估和客户报告高度相关；
+                合同校对、翻译、知识产权和品牌保护经验也能支持高科技企业的商业风险识别和双语材料准备。
+              </p>
+            </div>
+          </div>
+
+          <div class="item">
+            <div>
+              <div class="date">2022.08</div>
+              <div class="role">江苏省扬州市江都区人民法院 民一庭</div>
+            </div>
+            <div>
+              <h3>法律实习生</h3>
+              <p class="summary">
+                参与民商事案件审理辅助，围绕卷宗、庭审、争议焦点和裁判文书建立案件分析框架。
+              </p>
+              <ul class="achievement-list">
+                <li><strong>案件结构化：</strong>接触建筑工程、民间借贷、劳动争议、装饰装修等案件，围绕当事人、诉请、证据和程序节点建立案件框架。｜理由：国际仲裁和跨境争议需要快速搭建案件结构；简历对应：法院民商事案件审理辅助。</li>
+                <li><strong>庭审记录：</strong>旁听多场庭审，记录双方陈述与辩论要点，并结合疑问进行法规和类案检索。｜理由：体现争议焦点提炼和法律检索能力；简历对应：法院庭审旁听和检索经历。</li>
+                <li><strong>文书训练：</strong>在法官助理指导下尝试草拟判决书，学习连接事实归纳、证据判断、法律适用和裁判说理。｜理由：对应国际争议解决中的法律论证和材料准备；简历对应：法院判决书草拟训练。</li>
+                <li><strong>程序支持：</strong>协助卷宗整理、文书校对和归档，提升对文书准确性、流程节点和材料一致性的敏感度。｜理由：涉外项目材料量大，要求低错误率和流程意识；简历对应：法院卷宗和文书支持。</li>
+              </ul>
+              <p class="value">
+                <strong>体现价值：</strong>具备“事实-证据-法律-结论”的结构化分析能力，并能主动复盘自己在事实归纳和证据识别上的不足。
+              </p>
+              <p class="role-fit">
+                <strong>对应同类岗位：</strong>国际争议解决和监管风险评估都需要把事实、证据、法律依据和结论组织成清晰链条；
+                这段法院经历能支撑我完成案件背景梳理、争议焦点提炼和中英文研究底稿。
+              </p>
+            </div>
+          </div>
+
+          <div class="item">
+            <div>
+              <div class="date">2021.07</div>
+              <div class="role">江苏省扬州市江都区人民检察院 第一检察部</div>
+            </div>
+            <div>
+              <h3>法律实习生</h3>
+              <p class="summary">
+                参与刑事案件审查起诉辅助，围绕材料核对、卷宗阅读、讯问记录和审查报告完成事实与证据整理。
+              </p>
+              <ul class="achievement-list">
+                <li><strong>材料审查：</strong>核对公安机关移送审查起诉材料，检查主体信息、材料缺漏和程序节点，完成事实核对。｜理由：制裁、出口管制和尽职调查同样依赖主体识别与材料完整性判断；简历对应：检察院材料核对经历。</li>
+                <li><strong>卷宗分析：</strong>阅读 10 余份刑事卷宗，了解数十件案情，提炼犯罪事实、证据链条和争议疑点。｜理由：体现高密度材料阅读和关键信息提炼能力；简历对应：检察院卷宗阅读和案情分析经历。</li>
+                <li><strong>文书产出：</strong>独立完成 4 份案件审查报告，部分内容被检察官采纳。｜理由：体现法律判断和可交付文书能力；简历对应：检察院审查报告产出。</li>
+                <li><strong>程序支持：</strong>随检察官参与讯问并记录内容，理解事实核查、证据证明力和程序合规之间的关系。｜理由：涉外监管研究也需要程序意识和记录准确性；简历对应：检察院讯问记录经历。</li>
+              </ul>
+              <p class="value">
+                <strong>体现价值：</strong>较早形成证据意识、细节审查能力和事实核对习惯，能够在大量材料中识别关键信息并进行法律判断。
+              </p>
+              <p class="role-fit">
+                <strong>对应同类岗位：</strong>制裁、出口管制和尽职调查工作同样依赖事实核对、主体识别和材料完整性判断；
+                这段经历能证明我能在高密度材料中保持谨慎和准确。
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section>
+        <h2>竞赛、研究和领导力</h2>
+        <div class="timeline">
+          <div class="item">
+            <div>
+              <div class="date">2025.01 - 2025.06</div>
+              <div class="role">宾州州立大学街舞社</div>
+            </div>
+            <div>
+              <h3>副主席与部门负责人</h3>
+              <p class="summary">
+                参与管理 50+ 人团队，统筹团训、排练、演出、跨组织合作和赞助沟通。
+              </p>
+              <ul class="achievement-list">
+                <li><strong>团队管理：</strong>负责管理 50 余名成员组成的学生社团，统筹训练、排练与演出活动。｜理由：对应同类岗位中的项目协调和团队协作；简历对应：街舞社负责人经历。</li>
+                <li><strong>资源协调：</strong>主动对接校内外合作方，争取社团赞助并提升资源使用效率。｜理由：涉外商事团队常需要直接对接客户和跨团队沟通；简历对应：截图中的社团合作和赞助经历。</li>
+              </ul>
+              <p class="value">
+                <strong>体现价值：</strong>体现跨文化领导力、组织协调、资源沟通和团队执行能力，说明你不仅是参与者，也是组织者。
+              </p>
+              <p class="role-fit">
+                <strong>对应同类岗位：</strong>同类岗位通常包含内部项目协调；社团领导经历能证明我可以在多人协作、
+                时间压力和跨文化沟通中推动任务落地，并保持稳定的责任感。
+              </p>
+            </div>
+          </div>
+
+          <div class="item">
+            <div>
+              <div class="date">2022.12 - 2024.06</div>
+              <div class="role">国际金融法律学院师生共同研究计划</div>
+            </div>
+            <div>
+              <h3>企业法律规制跨学科研究项目成员</h3>
+              <p class="summary">
+                选题为法律与会计交叉视野中的公司法修订，关注公司股东出资义务、资本制度和资本公积相关问题。
+              </p>
+              <ul class="achievement-list">
+                <li><strong>跨学科研究：</strong>研究公司股东出资义务和公司法资本制度修订，自学公司金融、公司投融资和财务报表分析。｜理由：跨境交易涉及公司治理、资本结构和投资风险；简历对应：师生共同研究计划。</li>
+                <li><strong>问题讨论：</strong>与导师和项目成员讨论资本公积是否适用诉讼时效，并就公司法与会计规则交叉问题发表见解。｜理由：体现跨学科学习和法律论证能力；简历对应：研究项目讨论经历。</li>
+              </ul>
+              <p class="value">
+                <strong>体现价值：</strong>能够把公司法放进会计、金融和公司治理语境中理解，具备跨学科学习和商业法律洞察能力。
+              </p>
+              <p class="role-fit">
+                <strong>对应同类岗位：</strong>制裁、出口管制和跨境交易往往不只是法律问题，也涉及公司治理、财务、
+                投融资和业务结构；这段研究经历能证明我具备跨学科理解和快速补课能力。
+              </p>
+            </div>
+          </div>
+
+          <div class="item">
+            <div>
+              <div class="date">2022.10 - 2022.11</div>
+              <div class="role">第四届“笃行杯”法律案例分析大赛</div>
+            </div>
+            <div>
+              <h3>三等奖｜案例分析成员</h3>
+              <p class="summary">
+                赛题为讯飞集团与友邦技术、张敬轩等收购股份纠纷案，围绕企业检索、法规案例检索、对赌协议效力分析和全案结构化整理开展研究。
+              </p>
+              <ul class="achievement-list">
+                <li><strong>事实和主体检索：</strong>使用企业信息平台、北大法宝、中国裁判文书网和知网检索企业背景、法律法规和同类案例，筛选核心材料。｜理由：跨境尽职调查需要主体关系和交易事实梳理；简历对应：笃行杯企业和案例检索经历。</li>
+                <li><strong>交易争议分析：</strong>负责对赌协议效力部分撰写，梳理全案时间轴和人物关系图。｜理由：对应交易文件、公司争议和法律分析能力；简历对应：笃行杯对赌协议和结构化整理经历。</li>
+                <li><strong>比赛结果：</strong>团队获得第四届“笃行杯”法律案例分析大赛三等奖。｜理由：用结果证明研究和协作能力；简历对应：荣誉奖项截图。</li>
+              </ul>
+              <p class="value">
+                <strong>体现价值：</strong>擅长从复杂商业案件中建立结构，把公司、人物、交易、争议和法律问题转化为可沟通框架。
+              </p>
+              <p class="role-fit">
+                <strong>对应同类岗位：</strong>复杂交易和争议中的主体关系、时间线、交易结构和法律问题拆解，
+                能直接服务于跨境尽调、国际争议解决和客户简报的底稿搭建。
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section>
+        <h2>整体优势总结</h2>
+        <p>
+          你的经历可以总结成四条主线：第一，法律底盘扎实，覆盖检察院、法院、律所、企业法务四种场景；
+          第二，商法、公司法、合同和国际金融法方向明确，适合商业法律和法律科技；第三，进入美国后形成跨文化学习、
+          工作和领导力经验；第四，从 LastCheck 到 OpenComment，你已经把法律背景迁移到人工智能产品、内容增长和工作流执行中。
+        </p>
+        <p>
+          最值得强调的一句话是：你不是从法律“转走”，而是把法律训练迁移到了人工智能和产品运营里。
+          你的核心价值在于，能用法律人的严谨处理复杂信息，也能用产品和运营人的方式把复杂问题变成可执行的流程、内容和增长动作。
+        </p>
+        <p class="note">
+          本页面为个人经历底稿，适合继续扩写为求职叙事、个人网站介绍或正式简历素材库。
+        </p>
+      </section>
+    </main>
+  </article>
+</body>
+</html>
